@@ -31,6 +31,8 @@ Undergraduate @ HKUST (Guangzhou), working on robotics and AI.
 
 ![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shenghaotu81-droid&theme=tokyo-night&hide_border=true)
 
+![Snake animation](https://raw.githubusercontent.com/shenghaotu81-droid/shenghaotu81-droid/output/github-contribution-grid-snake.svg)
+
 <!--
 ## Hi there 👋
 **shenghaotu81-droid/shenghaotu81-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
