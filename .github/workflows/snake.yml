@@ -1,0 +1,27 @@
+# 贪吃蛇贡献图：每天自动生成一次，输出到 output 分支
+# 放到 shenghaotu81-droid/shenghaotu81-droid 仓库的 .github/workflows/snake.yml
+# 放好后在仓库 Actions 里手动跑一次，README 里的蛇就会出现
+name: Generate Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: shenghaotu81-droid
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
